@@ -1,4 +1,4 @@
 export const environment = {
-    baseUrl: 'https://dummyjson.com/',
+    baseUrl: 'https://dummyjson.com',
     production: true
 };
