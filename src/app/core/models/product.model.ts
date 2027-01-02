@@ -6,7 +6,7 @@ export interface ProductsModel {
     price: number,
     discountPercentage: number,
     rating: number,
-    stock: string,
+    stock: number,
     tags: string[],
     brand: string,
     sku: string,
