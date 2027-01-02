@@ -1,1 +1,16 @@
-<p>home works!</p>
+
+@if(error()){
+    <p>error loading all the products, please try again later</p>
+} @else if (products(); as res) {
+    @for (item of res.products; track item.id) {
+    <div class="grid grid-cols-2 gap-[16px] px-[16px] md:gap-[24px] md:px-0 md:grid-cols-4">
+        <app-product-card  
+        [product]="item" 
+        (buyNow)="addToCart($event)" 
+        (addToFavorite)="addToFav($event)" 
+    />
+    </div>
+    }
+}@else {
+    <p>loading....</p>
+}
