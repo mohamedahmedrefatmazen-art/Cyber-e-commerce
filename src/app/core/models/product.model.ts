@@ -22,7 +22,12 @@ export interface ProductsModel {
     images: string[],
     thumbnail: string[]
 }
-
+export interface ProductsList {
+    products: ProductsModel[]
+    "total": number,
+    "skip": number,
+    "limit": number
+}
 export interface DimensionsModel{
     width: number,
     height: number,
