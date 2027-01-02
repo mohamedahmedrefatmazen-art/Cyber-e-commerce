@@ -17,6 +17,7 @@ export class ProductCard {
     const discount = this.product().price * (this.product().discountPercentage/100);
     return price - discount
   })
+  isFav = input(false)
   onAddToCartClick(){
     if(this.product().stock > 0){
       this.buyNow.emit(this.product())
